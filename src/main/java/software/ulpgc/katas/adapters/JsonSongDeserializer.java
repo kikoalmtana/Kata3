@@ -16,7 +16,7 @@ public class JsonSongDeserializer implements SongDeserializer {
     public List<Song> deserialize(String json) {
         return deserialize(new Gson()
                 .fromJson(json, JsonObject.class)
-                .get("results")
+                .get("data")
                 .getAsJsonArray());
     }
 
@@ -35,7 +35,7 @@ public class JsonSongDeserializer implements SongDeserializer {
     }
 
     private Song deserialize(SongDTO song) {
-        return new Song(song.duration,
+        return new Song(song.track_position,
                 song.title_short,
                 song.duration / 60,
                 song.duration % 60,
