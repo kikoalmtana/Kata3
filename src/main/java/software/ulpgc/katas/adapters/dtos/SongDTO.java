@@ -6,7 +6,7 @@ public class SongDTO {
     public int duration;
     public Artist artist;
 
-    private class Artist {
+    public class Artist {
         public String name;
     }
 }
