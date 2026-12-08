@@ -7,6 +7,6 @@ public record Song(int index, String name, int minutes, int seconds, String arti
         return "Canción nº " + index +
                 " :" + name +
                 " (" + artist + ") | Duración: "
-                + minutes + ":" + seconds;
+                + minutes + ":" + String.format("%02d", seconds);
     }
 }
